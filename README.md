@@ -243,7 +243,7 @@ You can test APIs using:
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Shivani Agarwal**
 GitHub: https://github.com/ShivaniAgarwal01
 ---
 
